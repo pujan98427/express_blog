@@ -1,0 +1,46 @@
+{
+  "compilerOptions": {
+    /**
+     * TypeScript Configuration
+     * 
+     * WHAT IS TYPESCRIPT?
+     * TypeScript adds type checking to JavaScript. It catches errors before you run your code.
+     * Example: If you try to use a string as a number, TypeScript will warn you immediately.
+     * Without TypeScript, you'd only discover these errors when the app crashes in the browser.
+     * 
+     * WHY DO WE NEED THIS FILE?
+     * This tells TypeScript how to compile your code and what rules to follow.
+     * Without it, TypeScript won't know how to process .vue files or what types are available.
+     */
+    
+    "target": "ES2020", // Compile to ES2020 JavaScript (modern browsers support this)
+    "useDefineForClassFields": true, // Use modern class field syntax
+    "module": "ESNext", // Use ES modules (import/export) instead of CommonJS (require)
+    "lib": ["ES2020", "DOM", "DOM.Iterable"], // Include types for modern JS and browser APIs
+    
+    "skipLibCheck": true, // Skip type checking of declaration files (faster compilation)
+
+    /* Bundler mode - These settings work with Vite */
+    "moduleResolution": "bundler", // How to resolve module imports (Vite handles this)
+    "allowImportingTsExtensions": true, // Allow importing .ts files directly
+    "resolveJsonModule": true, // Allow importing JSON files
+    "isolatedModules": true, // Each file must be able to compile independently
+    "noEmit": true, // Don't generate .js files (Vite handles that)
+    "jsx": "preserve", // Don't transform JSX (Vue handles it)
+
+    /* Linting - These catch common mistakes */
+    "strict": true, // Enable all strict type checking (catches more errors)
+    "noUnusedLocals": true, // Error if you declare a variable but never use it
+    "noUnusedParameters": true, // Error if you declare a function parameter but never use it
+    "noFallthroughCasesInSwitch": true, // Error if switch case falls through without break
+
+    /* Path aliases - Makes imports cleaner */
+    "baseUrl": ".", // Base directory for resolving non-relative module names
+    "paths": {
+      "@/*": ["./src/*"] // Allows @/ to refer to src/ folder
+    }
+  },
+  "include": ["src/**/*.ts", "src/**/*.d.ts", "src/**/*.tsx", "src/**/*.vue"], // Files to compile
+  "references": [{ "path": "./tsconfig.node.json" }] // Reference to node-specific config
+}
+

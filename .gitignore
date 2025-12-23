@@ -1,0 +1,68 @@
+# Dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+# package-lock.json should be committed for consistent installs
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Build outputs
+frontend/dist/
+frontend/build/
+*.log
+
+# Test files
+test-output.css
+test-tailwind.html
+
+# Uploads (user-generated content)
+backend/uploads/
+
+# IDE and Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Desktop.ini
+
+# Temporary and unnecessary markdown files
+API_CONFIGURATION_GUIDE.md
+BINARY_IMAGE_STORAGE.md
+DATABASE_MIGRATION.md
+FINAL_TAILWIND_FIX.md
+FIX_TAILWIND_FINAL.md
+FIX_TAILWIND_NOW.md
+MANUAL_SLUG_IMPLEMENTATION_GUIDE.md
+QUICK_START.md
+VERIFY_TAILWIND.md
+
+# Keep README.md (main project documentation)
+
+# Database files
+*.sql
+*.db
+*.sqlite
+*.sqlite3
+
+# Cache
+.cache/
+.parcel-cache/
+.vite/
+
